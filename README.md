@@ -4,13 +4,13 @@ What I'm working on for the CU Intelligent Robotics Lab, in priority order, with
 Need something? Talk to me. See [how priorities are decided](https://github.com/lyleantieau/deliverables#how-priorities-are-decided).
 
 <!-- deliverables:start -->
-0 in progress · 2 up next · 0 waiting on others · [full board →](https://github.com/users/lyleantieau/projects/1)
+1 in progress · 1 up next · 0 waiting on others · [full board →](https://github.com/users/lyleantieau/projects/1)
 
 **Open items by group:** ARPG 0 · Cairo 0 · Correll 2 · HIRO 0 · Lab-wide 0
 
 | # | Deliverable | For | Priority | Status | Timeline |
 |---|---|---|---|---|---|
-| 1 | [Nutrunner V2 PCB design](https://github.com/lyleantieau/deliverables/issues/9) | Correll · Zack | Medium | Up next | by Dec 20 · 19 days left |
+| 1 | [Nutrunner V2 PCB design](https://github.com/lyleantieau/deliverables/issues/9) | Correll · Zack | Medium | In progress | by Dec 20 · 19 days left |
 | 2 | [Nutrunner V2 build](https://github.com/lyleantieau/deliverables/issues/12) | Correll · Zack | Medium | Up next | — |
 
 <details><summary>Done in the last 30 days (7)</summary>
