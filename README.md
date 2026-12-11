@@ -10,7 +10,7 @@ Need something? Talk to me. See [how priorities are decided](https://github.com/
 
 | # | Deliverable | For | Priority | Status | Timeline |
 |---|---|---|---|---|---|
-| 1 | [Nutrunner V2 PCB design](https://github.com/lyleantieau/deliverables/issues/9) | Correll · Zack | Medium | In progress | by Dec 20 · 10 days left |
+| 1 | [Nutrunner V2 PCB design](https://github.com/lyleantieau/deliverables/issues/9) | Correll · Zack | Medium | In progress | by Dec 20 · 9 days left |
 | 2 | [Nutrunner V2 build](https://github.com/lyleantieau/deliverables/issues/12) | Correll · Zack | Medium | Up next | — |
 
 <details><summary>Done in the last 30 days (4)</summary>
