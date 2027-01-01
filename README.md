@@ -10,18 +10,8 @@ Need something? Talk to me. See [how priorities are decided](https://github.com/
 
 | # | Deliverable | For | Priority | Status | Timeline |
 |---|---|---|---|---|---|
-| 1 | [Nutrunner V2 PCB design](https://github.com/lyleantieau/deliverables/issues/9) | Correll · Zack | Medium | In progress | by Dec 20 · ⚠️ 11 days overdue |
+| 1 | [Nutrunner V2 PCB design](https://github.com/lyleantieau/deliverables/issues/9) | Correll · Zack | Medium | In progress | by Dec 20 · ⚠️ 12 days overdue |
 | 2 | [Nutrunner V2 build](https://github.com/lyleantieau/deliverables/issues/12) | Correll · Zack | Medium | Up next | — |
-
-<details><summary>Done in the last 30 days (3)</summary>
-
-| Deliverable | For |
-|---|---|
-| [TouchIQ convex mold](https://github.com/lyleantieau/deliverables/issues/13) | Correll · Artemis |
-| [Tool changer 48V passthrough](https://github.com/lyleantieau/deliverables/issues/11) | Correll · Zack |
-| [Spot sensor & compute mounting](https://github.com/lyleantieau/deliverables/issues/5) | ARPG · Kali |
-
-</details>
 <!-- deliverables:end -->
 
 ---
